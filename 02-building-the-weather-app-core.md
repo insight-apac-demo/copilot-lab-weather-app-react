@@ -32,15 +32,19 @@
 1. Obtain API Key
 
    - Sign up at [OpenWeatherMap](https://openweathermap.org/price) to get a Free API key
+   - Note: new API keys can take a while to activate. If you get a `401 Invalid API key` error, wait a few minutes and try again
 
 2. Store API Key in Environment Variable
 
    - Create a new file in the project root called `.env`
-   - Add the API key:
+   - Add the API key (Vite only exposes variables prefixed with `VITE_` to your app):
 
      ```env
-     REACT_APP_WEATHER_API_KEY=your_api_key_here
+     VITE_WEATHER_API_KEY=your_api_key_here
      ```
+
+   - Read the key in your code with `import.meta.env.VITE_WEATHER_API_KEY`. If Copilot suggests `process.env.REACT_APP_...`, that is the Create React App convention and will not work in a Vite project
+   - Restart the dev server (`npm run dev`) after creating or changing `.env`
 
 3. Fetch Weather Data
 

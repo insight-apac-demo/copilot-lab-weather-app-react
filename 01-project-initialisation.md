@@ -12,22 +12,23 @@
 
 ### 1.1. Create a New React and TypeScript Project
 
-1. Initialise Project with Create React App
+1. Initialise Project with Vite
 
    ```bash
    npm create vite@latest weather-app -- --template react-ts
    ```
 
-2. Navigate to Project Directory
+2. Navigate to Project Directory and Install Dependencies
 
    ```bash
    cd weather-app
+   npm install
    ```
 
 3. Start the Development Server
 
    ```bash
-   npm run start
+   npm run dev
    ```
 
 ### 1.2. Set Up GitHub Copilot

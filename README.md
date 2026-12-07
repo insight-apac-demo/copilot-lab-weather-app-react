@@ -35,9 +35,8 @@ It is recommended that you try each method as you progress through this lab, as 
 4.  [State Management with React Hooks](04-state-management-with-react-hooks.md)
 5.  [Responsive Design and Accessibility](05-responsive-design-and-accessibility.md)
 6.  [Testing](06-testing.md)
-7.  [API Security](07-api-security.md)
-8.  [Documentation and README Generation](08-documentation-and-readme-generation.md)
-09. [Conclusion](09-conclusion.md)
+7.  [Documentation and README Generation](07-documentation-and-readme-generation.md)
+8.  [Conclusion](08-conclusion.md)
 
 
 ## Getting Stuck?
